@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo do Número Secreto</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+<h1>Jogo do Número Secreto</h1>
+
+<!-- Escolha do range -->
+<p>Escolha o intervalo:</p>
+<input type="radio" name="range" value="10" checked> 0 a 10
+<input type="radio" name="range" value="20"> 0 a 20
+<input type="radio" name="range" value="30"> 0 a 30
+
+<br><br>
+
+<!-- Tentativas -->
+<p>Quantidade de tentativas:</p>
+<input type="radio" name="tentativas" value="5" checked> 5
+<input type="radio" name="tentativas" value="10"> 10
+
+<br><br>
+
+<!-- Input -->
+<input type="number" id="chute" placeholder="Digite um número">
+<button onclick="jogar()">Tentar</button>
+
+<p id="mensagem"></p>
+<p id="chances"></p>
+<p id="pontos"></p>
+
+<button onclick="reiniciar()">Reiniciar</button>
+
+<script src="script.js"></script>
+</body>
+</html>
